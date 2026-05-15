@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 50px;
+    margin: 25px 80px;
+}
+
+.item{
+    width: 100%;
+    border: 2px solid rgb(56, 48, 48);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+img{
+    width: 100%;
+    transition: 0.3s;
+}
+
+img:hover{
+    transform: scale(1.1);
+}
+
+h1{
+    border-left: 10px solid red;
+    padding-left: 20px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+}
+
+h2{
+    text-shadow: 2px 2px 2px #bba8a8;
+}
+
+
+h1, h2, h3, li, .menulogo, footer{
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800px;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+}
+
+p{
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 400px;
+  font-style: normal;
+}
+
+p, h3{
+    margin: 20px;
+}
+
+h2:hover{
+    color: red;
+    cursor: pointer;
+}
+
+#navN1{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    margin-bottom: 20px;
+    position: sticky;
+    top: 0;
+}
+
+#liN1{
+    display: inline;
+    padding-left: 25px;
+}
+
+#liN1:hover{
+    background-color: rgb(219, 213, 213);
+    padding: 10px;
+    cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+a:hover{
+    color: black;
+}
+
+footer{
+    background-color: red;
+    color: white;
+    font-size: 8rem;
+}
+
+#divN{
+    background-color: rgb(219, 213, 213);
+    padding:20px 100px;
+    margin: 0px 200px;
+    border-radius: 15px;
+}
